@@ -17,3 +17,10 @@ min_split_char_number = 1000
 
 # retriever
 similarity_threshold = 2
+
+# user_id
+session_config = {
+    "configurable": {
+        "session_id": "user_001",
+    }
+}

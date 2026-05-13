@@ -69,12 +69,3 @@ class RagService(object):
         )
 
         return conversation_chain
-
-
-session_config = {
-    "configurable": {
-        "session_id": "user_001",
-    }
-}
-res = RagService().chain.invoke({"input": "我的身高170厘米，尺码推荐"}, session_config)
-print(res)
